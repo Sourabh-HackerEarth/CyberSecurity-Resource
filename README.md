@@ -152,6 +152,7 @@
 - http://sourceforge.net/p/attackvector/wiki/Home/(edited)
 
 ### Tools
+- [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPLv3) autonomous penetration testing platform. 50 specialist agents over MCP, 80+ offensive tools, proof of exploitation on every finding, runs locally.
 - [ctf-katana](https://github.com/ctf-katana/katana) - Automatic CTF Challenge Solver in Python3
 - [CyberChef](https://gchq.github.io/CyberChef) - a web app for encryption, encoding, compression and data analysis
   - [Repo](https://github.com/gchq/CyberChef)
